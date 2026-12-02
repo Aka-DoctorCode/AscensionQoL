@@ -1,12 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension QoL
 ## Notes: Quality of Life features to have easier access to in-game options.
 ## Author: Aka-DoctorCode
 ## Category: Utility
 ## Version: @project-version@
 ## SavedVariables: AscensionQoLDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionQoL\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionQoL\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1419816
 ## X-Wago-ID: QKy9JeK7
 

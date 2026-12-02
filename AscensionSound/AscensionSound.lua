@@ -263,6 +263,7 @@ function AscensionSound:createUI()
     local masterMute
     if self.ctx and self.ctx.createCheckbox then
         masterMute = self.ctx:createCheckbox({
+                tooltip = nil,
             parent = frame,
             text = "",
             getter = function() return getCVarBool(cvars.Master.toggle) end,
@@ -305,6 +306,7 @@ function AscensionSound:createUI()
     local expandBtn
     if self.ctx and self.ctx.createButton then
         expandBtn = self.ctx:createButton({
+                tooltip = nil,
             parent = frame,
             text = "Vol",
             width = expandBtnWidth,
@@ -372,6 +374,7 @@ function AscensionSound:createDropdownPanel()
             local cb
             if self.ctx and self.ctx.createCheckbox then
                 cb = self.ctx:createCheckbox({
+                        tooltip = nil,
                     parent = dropdown,
                     text = "",
                     getter = function() return getCVarBool(data.toggle) end,
@@ -392,10 +395,11 @@ function AscensionSound:createDropdownPanel()
             local slider
             if self.ctx and self.ctx.createSlider then
                 slider = self.ctx:createSlider({
+                        tooltip = nil,
                     parent = dropdown,
                     text = "",
-                    minVal = 0,
-                    maxVal = 100,
+                    minValue = 0,
+                    maxValue = 100,
                     step = 5,
                     getter = function() return getCVarNumber(data.volume) * 100 end,
                     setter = function(val) updateCVar(data.volume, val / 100) end,

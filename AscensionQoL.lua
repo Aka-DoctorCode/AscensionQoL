@@ -320,6 +320,7 @@ function private:createContextMenu(ctx, moduleFrame, profile, pos, defaultPos, o
     menu:Show()
 
     local lockBtn = ctx:createButton({
+            tooltip = nil,
         parent = menu,
         text = profile.locked and "Unlock" or "Lock",
         width = 170, height = btnHeight,
@@ -334,6 +335,7 @@ function private:createContextMenu(ctx, moduleFrame, profile, pos, defaultPos, o
     })
 
     local optBtn = ctx:createButton({
+            tooltip = nil,
         parent = menu,
         text = "Options",
         width = 170, height = btnHeight,
@@ -345,6 +347,7 @@ function private:createContextMenu(ctx, moduleFrame, profile, pos, defaultPos, o
     })
 
     local resetBtn = ctx:createButton({
+            tooltip = nil,
         parent = menu,
         text = "Reset position",
         width = 170, height = btnHeight,
@@ -363,6 +366,7 @@ function private:createContextMenu(ctx, moduleFrame, profile, pos, defaultPos, o
 
     if resetCallback then
         ctx:createButton({
+                tooltip = nil,
             parent = menu,
             text = "Reset to defaults",
             width = 170, height = btnHeight,
