@@ -4,11 +4,9 @@
 
 ***
 
-This add on will contain smaller add ons (modules) to provide QoL settings or additions that I find useful or that I have need.
+**Ascension Quality of Life (QoL)** is a collection of modular utilities that provide quality-of-life settings and enhancements for World of Warcraft.
 
-I will take suggestions for this add on as with any other add that I have made and will made. 
-
-### If you want any of the modules to become it own add on just request it.
+**Standalone module requests:** If a user wants any module to become its own standalone addon, it can be requested via Discord.
 
 
 ***
@@ -21,7 +19,7 @@ If you wish to turn off any of the modules type in chat: **`/aqol`** to access t
 
 ### **Ascension Sound:** is a simple and minimalistic add on to manage the in game Audio setting for retail **World of Warcraft**.
 
-### **AS** Key Features
+#### **AS** Key Features
 
 *   It creates a simple frame that you can place wherever you want on the screen and it has a fast mute toggle, `+` and `-` buttons to increase and decrease the master in game volume.
 *   You have access to a dropdown menu `VOL` to manage all the Audio sliders (including Master Volume) individually.
@@ -31,7 +29,7 @@ If you wish to turn off any of the modules type in chat: **`/aqol`** to access t
 
 ### **Ascension FPS:** is a simple and minimalistic add on for **World of Warcraft** that shows the current FPS and gives you access to some of the in game video settings sliders.
 
-### **AFPS** Key Features
+#### **AFPS** Key Features
 
 *   It creates a simple frame that you can place wherever you want on the screen and it has a fast access to the FPS and render scale and FPS sliders.
 *   Access its own contextual menu by `Right Clicking` the main frame which give access to some options.
@@ -40,7 +38,7 @@ If you wish to turn off any of the modules type in chat: **`/aqol`** to access t
 
 ### **Ascension AFK:** is a fully immersive AFK experience for **World of Warcraft** that transforms your idle screen into a cinematic interface.
 
-### **AAFK** Key Features
+#### **AAFK** Key Features
 
 *   Slowly applies a somnolence vignette fade that darkens screen edges and loses peripheral focus.
 *   Automatically limits in-game FPS cap to save hardware resources, and restores it instantly when you return.
@@ -54,7 +52,7 @@ If you wish to turn off any of the modules type in chat: **`/aqol`** to access t
 
 ### **Ascension Hearthstone:** is a QoL module that streamlines hearthstone casting.
 
-### **AH** Key Features
+#### **AH** Key Features
 
 *   Features a beautiful cinematic camera zoom and rotation while casting Hearthstone.
 *   **Recommended:** Install **Ascension Cast Bar (ACB)** for the best cinematic experience, as the default UI (including default cast bars) is hidden during the effect.
@@ -63,18 +61,16 @@ If you wish to turn off any of the modules type in chat: **`/aqol`** to access t
 
 ### **Ascension Mount Manager:** is a smart mount summoner that prioritizes mounts based on environment.
 
-### **AMM** Key Features
+#### **AMM** Key Features
 
 *   Prioritizes aquatic, flying or ground favorite mounts depending on your current location and state.
 *   Includes right-click context menu for quick access to service mounts.
 
 ***
 
-Este add on contendrá módulos más pequeños para proporcionar ajustes de calidad de vida o adiciones que me resulten útiles o que necesite.
+**Ascension Quality of Life (QoL)** es una colección de módulos ligeros que proporcionan ajustes y mejoras de calidad de vida para World of Warcraft.
 
-Aceptaré sugerencias para este add on, al igual que con cualquier otro add on que haya creado o vaya a crear.
-
-### Si quieres que alguno de los módulos se convierta en un complemento independiente, solo tienes que solicitarlo.
+**Solicitudes de módulos independientes:** Si deseas que alguno de los módulos se convierta en un complemento independiente, puedes solicitarlo a través de Discord.
 
 
 ***
